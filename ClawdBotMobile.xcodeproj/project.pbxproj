@@ -1,0 +1,388 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04A81B4BEAB643618C9BEBA5 /* TasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AF3D41794C447DDB9E96468 /* TasksView.swift */; };
+		0744CE2272E341F28CF79EAE /* LockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1641674690E54CB6A3190038 /* LockView.swift */; };
+		0D2D412E015E4B80974C5760 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06A30A3BDB4C42FF8063F7BE /* ChatView.swift */; };
+		0FF2F904235C43C5A4272643 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 32A6718B8085457C972BCAA8 /* Assets.xcassets */; };
+		109A3E1237FC4A8FB4B35173 /* BillsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BFD422CF63C4F6F9977E5EE /* BillsView.swift */; };
+		1D71F54045324A25BCFF9BAF /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8379394D39945B69B0F77BC /* SpeechService.swift */; };
+		320313A2293B424D8B264D97 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58AC5823C3914F1FA7E78D70 /* Models.swift */; };
+		34E4E52D4C034FD28D161216 /* AssistantEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2C876EAB0D42C198FE7CD1 /* AssistantEngine.swift */; };
+		461A22ADC6744A379670B7B8 /* ClawdBotMobileApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55C1B49809234EC8B1658026 /* ClawdBotMobileApp.swift */; };
+		535D23CA635B41BDAEE8DA49 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCC5B4E0647D45AD812D8F78 /* DashboardView.swift */; };
+		69233A6017764C4688277280 /* OrbView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B232819394424A888B514B0E /* OrbView.swift */; };
+		79E54CC4B50045AC93DC545F /* Database.swift in Sources */ = {isa = PBXBuildFile; fileRef = F43C873A8B0B41539549F7B7 /* Database.swift */; };
+		9017A62DF9444CC3806B8894 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = C896C717AE1B4A9F923F0C42 /* Services.swift */; };
+		A1DA8132B7B94FF095C5FA11 /* RemindersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B49332FB6E642F2A68F1E96 /* RemindersView.swift */; };
+		A53E500B4AB5460FAD4F4011 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABFDED2E7EE440269366E676 /* AppState.swift */; };
+		AA1111111111111111111111 /* KnowledgeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2222222222222222222222 /* KnowledgeService.swift */; };
+		BB1111111111111111111111 /* WebSearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2222222222222222222222 /* WebSearchService.swift */; };
+		BB9DC98C80194B86A58A071F /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C4671A8644E4FDF89D10064 /* MainTabView.swift */; };
+		CC1111111111111111111111 /* LLMService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC2222222222222222222222 /* LLMService.swift */; };
+		DDBCE28BA81A481090E93064 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BDF8C3E9F2A45A4BD58FFEC /* SettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0697CABDF859439EB09CF538 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		06A30A3BDB4C42FF8063F7BE /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		1641674690E54CB6A3190038 /* LockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockView.swift; sourceTree = "<group>"; };
+		1C4671A8644E4FDF89D10064 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		2BFD422CF63C4F6F9977E5EE /* BillsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillsView.swift; sourceTree = "<group>"; };
+		32A6718B8085457C972BCAA8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3B49332FB6E642F2A68F1E96 /* RemindersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemindersView.swift; sourceTree = "<group>"; };
+		4AF3D41794C447DDB9E96468 /* TasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksView.swift; sourceTree = "<group>"; };
+		55C1B49809234EC8B1658026 /* ClawdBotMobileApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClawdBotMobileApp.swift; sourceTree = "<group>"; };
+		58AC5823C3914F1FA7E78D70 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		7BDF8C3E9F2A45A4BD58FFEC /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AA2222222222222222222222 /* KnowledgeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeService.swift; sourceTree = "<group>"; };
+		ABFDED2E7EE440269366E676 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		B232819394424A888B514B0E /* OrbView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbView.swift; sourceTree = "<group>"; };
+		B235BA557E3A4BC48DAF9560 /* ClawdBotMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClawdBotMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB2222222222222222222222 /* WebSearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSearchService.swift; sourceTree = "<group>"; };
+		C896C717AE1B4A9F923F0C42 /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		CC2222222222222222222222 /* LLMService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMService.swift; sourceTree = "<group>"; };
+		CCC5B4E0647D45AD812D8F78 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		DB2C876EAB0D42C198FE7CD1 /* AssistantEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantEngine.swift; sourceTree = "<group>"; };
+		E8379394D39945B69B0F77BC /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		F43C873A8B0B41539549F7B7 /* Database.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Database.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7255DC3C44ED4DCAAED1155D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		87023EACA74040FD88A57D32 = {
+			isa = PBXGroup;
+			children = (
+				ABFDED2E7EE440269366E676 /* AppState.swift */,
+				DB2C876EAB0D42C198FE7CD1 /* AssistantEngine.swift */,
+				55C1B49809234EC8B1658026 /* ClawdBotMobileApp.swift */,
+				F43C873A8B0B41539549F7B7 /* Database.swift */,
+				58AC5823C3914F1FA7E78D70 /* Models.swift */,
+				C896C717AE1B4A9F923F0C42 /* Services.swift */,
+				E8379394D39945B69B0F77BC /* SpeechService.swift */,
+				AA2222222222222222222222 /* KnowledgeService.swift */,
+				BB2222222222222222222222 /* WebSearchService.swift */,
+				CC2222222222222222222222 /* LLMService.swift */,
+				C059EE556F1E4953AD096666 /* Views */,
+				0697CABDF859439EB09CF538 /* Info.plist */,
+				32A6718B8085457C972BCAA8 /* Assets.xcassets */,
+				A1AC195C203542EC8ECC3484 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1AC195C203542EC8ECC3484 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B235BA557E3A4BC48DAF9560 /* ClawdBotMobile.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C059EE556F1E4953AD096666 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2BFD422CF63C4F6F9977E5EE /* BillsView.swift */,
+				06A30A3BDB4C42FF8063F7BE /* ChatView.swift */,
+				CCC5B4E0647D45AD812D8F78 /* DashboardView.swift */,
+				1641674690E54CB6A3190038 /* LockView.swift */,
+				1C4671A8644E4FDF89D10064 /* MainTabView.swift */,
+				B232819394424A888B514B0E /* OrbView.swift */,
+				3B49332FB6E642F2A68F1E96 /* RemindersView.swift */,
+				7BDF8C3E9F2A45A4BD58FFEC /* SettingsView.swift */,
+				4AF3D41794C447DDB9E96468 /* TasksView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		26832A9018FE495FABEBABB7 /* ClawdBotMobile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE65B327377F47C8820582A2 /* Build configuration list for PBXNativeTarget "ClawdBotMobile" */;
+			buildPhases = (
+				F0216D7EF2A2434A9874E6A5 /* Sources */,
+				7255DC3C44ED4DCAAED1155D /* Frameworks */,
+				76C5198D493548949C9E339D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClawdBotMobile;
+			productName = ClawdBotMobile;
+			productReference = B235BA557E3A4BC48DAF9560 /* ClawdBotMobile.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		807410DC06FF4732A5F558A8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2620;
+			};
+			buildConfigurationList = 53F97EF3A0614B52BB4BF89A /* Build configuration list for PBXProject "ClawdBotMobile" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 87023EACA74040FD88A57D32;
+			productRefGroup = A1AC195C203542EC8ECC3484 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				26832A9018FE495FABEBABB7 /* ClawdBotMobile */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		76C5198D493548949C9E339D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0FF2F904235C43C5A4272643 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F0216D7EF2A2434A9874E6A5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A53E500B4AB5460FAD4F4011 /* AppState.swift in Sources */,
+				34E4E52D4C034FD28D161216 /* AssistantEngine.swift in Sources */,
+				461A22ADC6744A379670B7B8 /* ClawdBotMobileApp.swift in Sources */,
+				79E54CC4B50045AC93DC545F /* Database.swift in Sources */,
+				320313A2293B424D8B264D97 /* Models.swift in Sources */,
+				9017A62DF9444CC3806B8894 /* Services.swift in Sources */,
+				1D71F54045324A25BCFF9BAF /* SpeechService.swift in Sources */,
+				AA1111111111111111111111 /* KnowledgeService.swift in Sources */,
+				BB1111111111111111111111 /* WebSearchService.swift in Sources */,
+				CC1111111111111111111111 /* LLMService.swift in Sources */,
+				109A3E1237FC4A8FB4B35173 /* BillsView.swift in Sources */,
+				0D2D412E015E4B80974C5760 /* ChatView.swift in Sources */,
+				535D23CA635B41BDAEE8DA49 /* DashboardView.swift in Sources */,
+				0744CE2272E341F28CF79EAE /* LockView.swift in Sources */,
+				BB9DC98C80194B86A58A071F /* MainTabView.swift in Sources */,
+				69233A6017764C4688277280 /* OrbView.swift in Sources */,
+				A1DA8132B7B94FF095C5FA11 /* RemindersView.swift in Sources */,
+				DDBCE28BA81A481090E93064 /* SettingsView.swift in Sources */,
+				04A81B4BEAB643618C9BEBA5 /* TasksView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2472E299B7DF409A87D7A6C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ClawdBot;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.ClawdBotMobile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		389B20B23B764106B0D4D829 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 63X53AU8B5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5D7930138AAF43E5AD8E4C71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 63X53AU8B5;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FD6D803AD8D54A9F9EE1301D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ClawdBot;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.ClawdBotMobile;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		53F97EF3A0614B52BB4BF89A /* Build configuration list for PBXProject "ClawdBotMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				389B20B23B764106B0D4D829 /* Debug */,
+				5D7930138AAF43E5AD8E4C71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BE65B327377F47C8820582A2 /* Build configuration list for PBXNativeTarget "ClawdBotMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2472E299B7DF409A87D7A6C6 /* Debug */,
+				FD6D803AD8D54A9F9EE1301D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 807410DC06FF4732A5F558A8 /* Project object */;
+}

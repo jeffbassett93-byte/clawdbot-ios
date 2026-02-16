@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Auri uses Face ID to protect your private assistant data</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Auri adds calendar events for tasks and bill due dates</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Auri adds calendar events for tasks and bill due dates</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Auri uses speech recognition so you can talk to the orb</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Auri needs microphone access for voice conversations</string>
+</dict>
+</plist>
